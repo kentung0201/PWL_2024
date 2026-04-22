@@ -6,9 +6,10 @@ use App\Http\Controllers\HomeController;
 use App\Http\Controllers\AboutController;
 use App\Http\Controllers\ArticleController;
 use App\Http\Controllers\PhotoController;
+use App\Http\Controllers\WelcomeController;
 
-
-
+Route::get('/hello', [WelcomeController::class, 'hello']);
+Route::get('/greeting', [WelcomeController::class, 'greeting']);
 Route::get('/world', function () {
     return 'World';
 });
